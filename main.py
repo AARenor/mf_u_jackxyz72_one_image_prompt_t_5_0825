@@ -6,7 +6,7 @@ TEXT = "A {subject} beside a wall with a neat row of small holes in the plaster.
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output")))
 
 
 def main() -> None:
